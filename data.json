@@ -1,0 +1,91 @@
+
+{
+    "brand": {
+        "name": "SANGAM",
+        "organisation": "NAMAH",
+        "tagline": "A room full of interesting people.",
+        "registrationUrl": ""
+    },
+
+    "pillars": [
+        {
+            "title": "CONVERSATIONS",
+            "description": "The kind that start at the snack table and run past the closing time.",
+            "image": "assets/images/conversation.jpg"
+        },
+        {
+            "title": "COMMUNITY",
+            "description": "Strangers who become familiar faces. Familiar faces who become your people.",
+            "image": "assets/images/community.jpg"
+        },
+        {
+            "title": "COLLABORATION",
+            "description": "Introductions that turn into projects, ideas, opportunities and friendships.",
+            "image": "assets/images/collaboration.jpg"
+        }
+    ],
+
+    "gallery": [
+        {
+            "title": "Real Conversations.",
+            "description": "Beyond the ordinary.",
+            "image": "assets/images/event1.jpg"
+        },
+        {
+            "title": "Unexpected Connections.",
+            "description": "Different minds. Shared curiosity.",
+            "image": "assets/images/event2.jpg"
+        },
+        {
+            "title": "Little Moments.",
+            "description": "The memories between conversations.",
+            "image": "assets/images/event3.jpg"
+        },
+        {
+            "title": "More Than A Meetup.",
+            "description": "A community beyond the room.",
+            "image": "assets/images/event4.jpg"
+        }
+    ],
+
+    "featuredGuest": {
+        "name": "Joy Banerjee",
+        "role": "VP Design, Blinkit",
+        "description": "Nearly three decades of industry experience, including work across Zomato, Cleartrip and Blinkit.",
+        "image": "assets/images/joy.jpg"
+    },
+
+    "editions": [
+        {
+            "number": "001",
+            "title": "SANGAM #001",
+            "description": "Edition details to be added."
+        },
+        {
+            "number": "002",
+            "title": "SANGAM #002",
+            "description": "Edition details to be added."
+        },
+        {
+            "number": "003",
+            "title": "SANGAM #003",
+            "description": "Edition details to be added."
+        },
+        {
+            "number": "004",
+            "title": "SANGAM #004",
+            "description": "Explore the conversations, connections and memorable moments."
+        }
+    ],
+
+    "partners": [
+        "Dabur India",
+        "Commudle",
+        "GDG New Delhi",
+        "Third Wave Coffee",
+        "Blue Tokai",
+        "Chelvies Coffee",
+        "HiveSchool",
+        "Arora Lemon"
+    ]
+}

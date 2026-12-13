@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#141311">
+    <title>SANGAM® — Beyond Ordinary Conversations</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader-logo">SANGAM<span>.</span></div>
+        <div class="loader-bottom">
+            <span>GOOD THINGS TAKE A MOMENT.</span>
+            <span id="counter">00%</span>
+        </div>
+    </div>
+
+    <div id="progress"></div>
+    <div id="cursor"></div>
+
+    <header class="navbar">
+        <a href="#home" class="logo">
+            SANGAM<span>.</span>
+            <small>BY NAMAH</small>
+        </a>
+
+        <div class="nav-actions">
+            <a href="#join" class="nav-join">BECOME PART ↗</a>
+            <button id="menuToggle" aria-expanded="false">
+                MENU <span>☰</span>
+            </button>
+        </div>
+    </header>
+
+    <nav id="menu" class="menu" inert>
+        <button id="closeMenu">CLOSE ✕</button>
+        <a href="#home">Home<span>01</span></a>
+        <a href="#about">About<span>02</span></a>
+        <a href="#experience">Experience<span>03</span></a>
+        <a href="#grid">GRID Podcast<span>04</span></a>
+        <a href="#editions">Editions<span>05</span></a>
+        <a href="#join">Join Us<span>06</span></a>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/videos/hero.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-overlay"></div>
+            <div class="hero-grid"></div>
+
+            <div class="hero-meta">
+                <span>( CURATED OFFLINE COMMUNITY )</span>
+                <span class="recording">● REC — SANGAM</span>
+            </div>
+
+            <div class="hero-content">
+                <h1>
+                    <span class="line"><b>A ROOM</b></span>
+                    <span class="line serif"><b>FULL OF</b></span>
+                    <span class="line"><b>INTERESTING</b></span>
+                    <span class="line indent"><b>PEOPLE<i>.</i></b></span>
+                </h1>
+            </div>
+
+            <div class="hero-bottom">
+                <p>
+                    Different minds.<br>
+                    One extraordinary room.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button magnetic" href="#join">
+                        BECOME PART ↗
+                    </a>
+                    <a class="button outline magnetic" href="#about">
+                        ENTER THE ROOM ↓
+                    </a>
+                </div>
+
+                <span class="scroll-label">SCROLL TO EXPLORE ↓</span>
+            </div>
+
+        </section>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>CONVERSATIONS ✳ COMMUNITY ✳ COLLABORATION ✳ </span>
+                <span>CONVERSATIONS ✳ COMMUNITY ✳ COLLABORATION ✳ </span>
+            </div>
+        </div>
+
+        <section class="about section" id="about">
+
+            <div class="eyebrow reveal">( 01 / WHO WE ARE )</div>
+
+            <h2 class="heading reveal">WHAT IS<br>SANGAM?</h2>
+
+            <p class="intro reveal">
+                Not another networking event.
+                <em>A curated offline community</em>
+                bringing curious minds together for real conversations,
+                unexpected connections and meaningful collaborations.
+            </p>
+
+            <div id="pillars"></div>
+
+        </section>
+
+        <section class="experience section" id="experience">
+
+            <div class="eyebrow reveal">( 02 / INSIDE THE ROOM )</div>
+
+            <h2 class="heading reveal">
+                THE ROOM.<br>
+                THE <em>ENERGY.</em>
+            </h2>
+
+            <div class="gallery-controls">
+                <span>THE SANGAM EXPERIENCE</span>
+                <div>
+                    <button id="galleryPrev" aria-label="Previous photo">←</button>
+                    <button id="galleryNext" aria-label="Next photo">→</button>
+                </div>
+            </div>
+
+            <div class="gallery" id="gallery"></div>
+
+        </section>
+
+        <section class="grid-podcast section" id="grid">
+
+            <div class="eyebrow reveal">( 03 / UNSCRIPTED CONVERSATIONS )</div>
+
+            <h2 class="grid-title reveal">GRID<span>.</span></h2>
+
+            <div class="podcast-layout">
+                <div class="podcast-image reveal" id="guestImage"></div>
+
+                <div class="podcast-info reveal">
+                    <span class="eyebrow">FEATURED GUEST</span>
+                    <h3 id="guestName"></h3>
+                    <p id="guestRole"></p>
+                    <p id="guestDescription"></p>
+                    <a class="button outline" href="#editions">
+                        EXPLORE EDITIONS ↗
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="editions section" id="editions">
+
+            <div class="eyebrow reveal">( 04 / THE ARCHIVE )</div>
+
+            <h2 class="heading reveal">
+                EVERY ROOM.<br>
+                A NEW <em>STORY.</em>
+            </h2>
+
+            <div id="editionList"></div>
+
+        </section>
+
+        <section class="partners section" id="partners">
+
+            <div class="eyebrow reveal">( 05 / OUR ECOSYSTEM )</div>
+
+            <h2 class="heading reveal">
+                BETTER<br>TOGETHER.
+            </h2>
+
+            <p>Brands and communities from the SANGAM journey.</p>
+
+            <div class="partner-grid" id="partnerGrid"></div>
+
+        </section>
+
+        <section class="unfiltered section" id="unfiltered">
+
+            <div class="eyebrow reveal">( 06 / BEHIND THE SCENES )</div>
+
+            <h2 class="reveal">
+                SANGAM<br><em>Unfiltered.</em>
+            </h2>
+
+            <p class="reveal">
+                The chaos. The laughter. The unexpected moments.
+                The stories that never make it to the official edit.
+            </p>
+
+            <span class="coming-soon">CONCEPT / COMING SOON</span>
+
+        </section>
+
+        <footer class="footer section" id="join">
+
+            <div class="eyebrow reveal">( 07 / YOUR INVITATION )</div>
+
+            <h2 class="reveal">
+                YOU.<br>
+                US.<br>
+                ONE ROOM<span>.</span>
+            </h2>
+
+            <p>Come curious. Leave connected.</p>
+
+            <button class="button magnetic" id="joinButton">
+                BECOME PART OF SANGAM ↗
+            </button>
+
+            <div class="footer-bottom">
+                <span>© SANGAM BY NAMAH</span>
+                <span>BUILT FOR INTERESTING PEOPLE.</span>
+                <a href="#home">BACK TO TOP ↑</a>
+            </div>
+
+        </footer>
+
+    </main>
+
+    <dialog id="joinDialog">
+        <button id="closeDialog" aria-label="Close">✕</button>
+        <h2>ENTER THE ROOM.</h2>
+        <p>Official community applications will be available once the registration link is connected.</p>
+        <button class="button" id="dialogDone">CLOSE</button>
+    </dialog>
+
+</body>
+</html>
